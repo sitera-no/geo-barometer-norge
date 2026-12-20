@@ -17,7 +17,7 @@ Protocol: [sitering-metoden](https://github.com/sitera-no/sitering-metoden).
 Sector barometers published on sitera.no since June 2026, in machine-readable form
 (thirteen at the 18.09.2026 extraction; rekruttering utgave 3, strafferett utgave 1 and it-saas
 utgave 2 — five engines — are added in the release of 23.09.2026; forretningsjus utgave 2 — five engines, draws 28.09 and 29.09.2026 — is added in the next
-release; arverett utgave 1 and ai-synlighet utgave 2 — five engines, draws 10.10 and 11.10.2026 — are added in the release of 11.10.2026; entrepriserett utgave 2 and anskaffelsesrett utgave 2 — five engines, draws 09.11 and 10.11.2026 — are added in the release of 10.11.2026; regnskap utgave 4 and arbeidsrett utgave 4 — five engines, draws 22.11 and 23.11.2026 — are added in the release of 23.11.2026; radgivning utgave 2 — six engines (+ Google AI Mode), draws 05.12 and 06.12.2026 — is added in the release of 07.12.2026). Four engines — ChatGPT, Gemini, Claude, Perplexity — asked a frozen set of buyer questions in
+release; arverett utgave 1 and ai-synlighet utgave 2 — five engines, draws 10.10 and 11.10.2026 — are added in the release of 11.10.2026; entrepriserett utgave 2 and anskaffelsesrett utgave 2 — five engines, draws 09.11 and 10.11.2026 — are added in the release of 10.11.2026; regnskap utgave 4 and arbeidsrett utgave 4 — five engines, draws 22.11 and 23.11.2026 — are added in the release of 23.11.2026; radgivning utgave 2 — six engines (+ Google AI Mode), draws 05.12 and 06.12.2026 — is added in the release of 07.12.2026; ai-synlighet utgave 3 — six engines, draws 18.12 and 20.12.2026 — is added in the release of 20.12.2026). Four engines — ChatGPT, Gemini, Claude, Perplexity — asked a frozen set of buyer questions in
 browser sessions without personalisation, most sectors in two draws on separate days. Editions
 measured from 19.09.2026 use five engines (+ Copilot) and a denominator of 25 per draw; they are
 not comparable with the 20-cell editions and are never presented as a trend.
@@ -123,6 +123,13 @@ Known consequences, none of them corrected:
   (996 192 865) is a holding company without employees. On Copilot, questions 3–5 were sent with a stray HTML line
   break in both draws; the answers are counted. `kilde` and `note` are empty. Pseudonyms use the salt of the
   forretningsjus-u2 matrices.
+- `ai-synlighet-u3` (national panel, six engines, draws 18.12 and 20.12.2026, matrices in `matriser/ai-synlighet-u3-…`):
+  denominator `/30` per draw, questions unchanged under the key `ai-synlighet-u2`. Not compared figure for figure with
+  utgave 2. Sitera publishes this barometer and sells the same service: it is excluded from every figure and coded
+  `hors_panel`, like foreign agencies and software. `Elevate Labs²` and `Avatr²`: no entity under that name in
+  Enhetsregisteret on 20.12.2026, `orgnr` empty. `AIKI¹` and `Akari¹`: no AI-visibility service found on their own
+  sites on 20.12.2026. One answer to the control question used an agency as a price example; it is not counted.
+  `kilde` and `note` are empty. Pseudonyms use the salt of the forretningsjus-u2 matrices.
 - `it-saas` utgave 1 (June 2026) had no table on its page; utgave 2 (September 2026, five engines) is included with the column headings as printed (`Nivå`, `Selskap`, `Siteringsgrad`).
 - In `immaterialrett`, the firm cell contains an inline annotation glued to the name
   (`Zacco NorwaySitert i fire av fire motorer`). That is the page's own markup, preserved.
